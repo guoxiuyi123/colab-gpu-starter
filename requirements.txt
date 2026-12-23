@@ -1,0 +1,4 @@
+# Add only incremental packages not preinstalled on Google Colab.
+# Do NOT pin torch/torchvision/torchaudio here unless you specifically need a
+# different CUDA build—Colab already ships with a GPU-matched PyTorch stack.
+tqdm>=4.66.0

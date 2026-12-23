@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter / Colab local checkpoints
+.ipynb_checkpoints/
+
+# Training outputs & local datasets
+outputs/
+checkpoints/
+logs/
+runs/
+data/
+*.pt
+*.pth
+*.ckpt
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
